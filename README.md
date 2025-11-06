@@ -21,7 +21,6 @@
   <h3>🤝 Connect with me:</h3>
   <h4>Telegram: <a href=https://t.me/morrsa>@morrsa</a></h4>                                                                                                           
   <h4>E-Mail: <a href="mailto:voxfoot@gmail.com">voxfoot@gmail.com</a></h4>                                                                                                       
-  <h4>My Hexlet profile: <a href=https://ru.hexlet.io/u/morsa>Hexlet profile</a></h4>
 </div>
 <!---
 Vox1oot/Vox1oot is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
