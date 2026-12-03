@@ -1,41 +1,49 @@
 # Vitaliy Morzhov
 
-**Software Engineer | Frontend Engineering | Software Architecture**
+**Software Engineer · Frontend Engineering · Software Architecture**
 
-Software Engineer with 4+ years of commercial experience building web applications.
+I'm a Software Engineer specializing in frontend development, with a growing focus on backend engineering and software architecture.
 
-My primary expertise is frontend engineering, with a growing focus on backend development, software architecture, system design, and AI-assisted engineering.
+I'm passionate about building reliable, maintainable, and scalable applications, solving complex engineering problems, and continuously improving development practices.
 
-I value maintainable architecture, clean code, performance, and pragmatic engineering decisions.
+## Technical Expertise
 
-## Engineering Expertise
-
-| Area | Technologies & Practices |
+| Area | Technologies |
 | --- | --- |
-| Frontend | TypeScript, JavaScript, Vue, React, Next.js, Quasar |
+| Languages | TypeScript, JavaScript |
+| Frontend | Vue, React, Next.js, Quasar |
 | Backend | Node.js, Fastify, NestJS |
 | Databases | PostgreSQL, Redis |
 | Infrastructure | Docker, Nginx, GitLab CI/CD |
-| Testing | Jest, Vitest, React Testing Library |
-| Architecture | SSR, Design Patterns, Modular Architecture |
+| Testing | Vitest, Jest, Testing Library |
+| Build Tools | Vite, Webpack |
 
-## Professional Experience
+## Engineering Interests
 
-- Building and maintaining large-scale web applications.
-- Designing and improving frontend architecture.
-- Developing server-side rendered applications.
-- Optimizing application performance and reliability.
-- Integrating complex business logic and third-party services.
-- Improving development workflows through automation and AI.
+- Software Architecture & System Design
+- Frontend Architecture & Design Patterns
+- Server-Side Rendering & Web Performance
+- Backend Engineering & Distributed Systems
+- Software Quality & Maintainability
+- Developer Experience & Automation
+- AI-Assisted Software Engineering
 
-## Current Focus
+## Currently Exploring
 
-- Software architecture and system design.
-- Backend engineering with Go.
-- Advanced JavaScript and TypeScript.
-- Distributed systems and engineering practices.
-- AI-assisted software development.
+- Go and backend development
+- Software architecture and architectural patterns
+- Distributed systems
+- Advanced JavaScript and TypeScript
+- AI-driven development workflows
 
-## Connect
+## Engineering Philosophy
+
+- Simplicity over unnecessary complexity.
+- Pragmatism over dogmatism.
+- Maintainability over short-term convenience.
+- Understand the problem before designing the solution.
+- Continuous learning as part of engineering.
+
+## Connect with Me
 
 [Telegram](https://t.me/morrsa) · [Email](mailto:voxfoot@gmail.com)
